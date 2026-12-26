@@ -1,4 +1,5 @@
 # Laaouatni - Portfolio di Laaouatni.
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/fcc4)
 [Sito è finalmente disponibile online][1]
 
 questo è il quinto (5 su 5) progetto di FreeCodeCamp.org.
